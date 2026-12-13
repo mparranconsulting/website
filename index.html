@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="M Parran Strategy & Consulting provides grant management, program development, strategic planning, and organizational consulting.">
+  <title>M Parran Strategy & Consulting</title>
+
+  <style>
+    :root {
+      --navy: #172b43;
+      --gold: #b69a66;
+      --ivory: #faf8f3;
+      --white: #ffffff;
+      --text: #303945;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      line-height: 1.7;
+      background: var(--ivory);
+    }
+
+    header {
+      background: var(--white);
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .brand {
+      font-family: Georgia, serif;
+      font-size: 23px;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .brand small {
+      display: block;
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-top: 7px;
+      color: #777;
+    }
+
+    nav a {
+      color: var(--navy);
+      text-decoration: none;
+      margin-left: 24px;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: var(--gold); }
+
+    .hero {
+      background: var(--navy);
+      color: var(--white);
+      padding: 110px 8%;
+    }
+
+    .hero-inner {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      color: var(--gold);
+      font-weight: bold;
+    }
+
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: normal;
+      line-height: 1.25;
+    }
+
+    h1 {
+      font-size: clamp(40px, 6vw, 66px);
+      margin: 22px 0;
+    }
+
+    .hero p {
+      font-size: 19px;
+      max-width: 650px;
+      color: #e1e5ea;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 13px 25px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 20px;
+      border-radius: 3px;
+    }
+
+    section {
+      padding: 75px 8%;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: clamp(30px, 4vw, 42px);
+      color: var(--navy);
+      margin: 10px 0 25px;
+    }
+
+    .intro p {
+      font-size: 18px;
+      max-width: 830px;
+    }
+
+    .services {
+      background: var(--white);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 25px;
+      margin-top: 35px;
+    }
+
+    .service {
+      padding: 28px;
+      border: 1px solid #e4e0d7;
+      border-top: 4px solid var(--gold);
+      background: var(--ivory);
+    }
+
+    .service h3 {
+      color: var(--navy);
+      font-size: 24px;
+      margin: 0 0 12px;
+    }
+
+    .service p { margin: 0; }
+
+    .approach {
+      background: #f0eee7;
+    }
+
+    .approach p {
+      font-size: 18px;
+      max-width: 850px;
+    }
+
+    .contact {
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+    }
+
+    .contact h2 { color: var(--white); }
+
+    footer {
+      background: #101f31;
+      color: #c8cdd4;
+      text-align: center;
+      padding: 25px;
+      font-size: 13px;
+    }
+
+    @media (max-width: 650px) {
+      header { display: block; }
+      nav { margin-top: 20px; }
+      nav a {
+        display: inline-block;
+        margin: 0 18px 10px 0;
+      }
+      .grid { grid-template-columns: 1fr; }
+      .hero { padding-top: 75px; padding-bottom: 75px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">
+      M Parran
+      <small>Strategy &amp; Consulting</small>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#approach">Approach</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow">Strategy · Systems · Impact</div>
+        <h1>From funding strategy to measurable impact.</h1>
+        <p>
+          Practical consulting for organizations navigating
+          grants, program implementation, and organizational change.
+        </p>
+        <a class="button" href="#services">Explore Our Services</a>
+      </div>
+    </div>
+
+    <section id="about" class="intro">
+      <div class="container">
+        <div class="eyebrow">About Us</div>
+        <h2>Experience that translates into action.</h2>
+        <p>
+          M Parran Strategy &amp; Consulting helps organizations
+          turn complex requirements, ambitious goals, and
+          competing priorities into workable strategies.
+        </p>
+        <p>
+          Drawing on extensive experience in public-sector
+          administration, federal grants management, program
+          development, and organizational improvement, we bring
+          a practical perspective to challenges that require
+          both strategic thinking and operational follow-through.
+        </p>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <div class="container">
+        <div class="eyebrow">What We Do</div>
+        <h2>Our Services</h2>
+
+        <div class="grid">
+          <div class="service">
+            <h3>Grant Development &amp; Management</h3>
+            <p>
+              Funding strategy, proposal development,
+              grant implementation, reporting, compliance,
+              and performance management.
+            </p>
+          </div>
+
+          <div class="service">
+            <h3>Program Design &amp; Evaluation</h3>
+            <p>
+              Program planning, implementation support,
+              performance measures, process improvement,
+              and evaluation frameworks.
+            </p>
+          </div>
+
+          <div class="service">
+            <h3>Strategic Planning &amp; Organizational Development</h3>
+            <p>
+              Strategic priorities, operational planning,
+              organizational assessment, workflow improvement,
+              and accountability structures.
+            </p>
+          </div>
+
+          <div class="service">
+            <h3>Training &amp; Technical Assistance</h3>
+            <p>
+              Practical training, facilitated learning,
+              capacity building, and tailored technical
+              assistance for teams and organizations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="approach" class="approach">
+      <div class="container">
+        <div class="eyebrow">Our Approach</div>
+        <h2>Thoughtful strategy. Practical solutions.</h2>
+        <p>
+          Good planning doesn't end with a written report.
+          We focus on clear objectives, realistic implementation,
+          useful data, and systems that help organizations
+          deliver on their commitments.
+        </p>
+        <p>
+          Our work is collaborative, grounded in experience,
+          and designed to help organizations build lasting
+          capacity—not just complete the next task.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="eyebrow">Let's Connect</div>
+        <h2>Let's talk about what's next.</h2>
+        <p>
+          Interested in discussing a project or consulting opportunity?
+        </p>
+        <a class="button" href="mailto:monica@mparranconsulting.com">
+          Get in Touch
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 M Parran Strategy &amp; Consulting.
+    All rights reserved.
+  </footer>
+
+</body>
+</html>
