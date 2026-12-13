@@ -317,10 +317,21 @@
     </section>
   </main>
 
-  <footer>
-    &copy; 2026 M Parran Strategy &amp; Consulting.
-    All rights reserved.
-  </footer>
+  
+<footer>
+  &copy; 2026<span id="copyright-year"></span>
+  M Parran Strategy &amp; Consulting.
+  All rights reserved.
+</footer>
+
+<script>
+  const year = new Date().getFullYear();
+  if (year > 2026) {
+    document.getElementById("copyright-year").textContent =
+      "–" + year;
+  }
+</script>
+
 
 </body>
 </html>
